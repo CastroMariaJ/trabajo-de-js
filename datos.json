@@ -1,0 +1,42 @@
+[
+  {
+    "id": 201,
+    "nombre": "Breaking Bad",
+    "genero": "Drama / Thriller",
+    "año_inicio": 2008,
+    "año_fin": 2013,
+    "temporadas": 5,
+    "calificacion": 9.5,
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 202,
+    "nombre": "Squid Game",
+    "genero": "Drama / Suspenso",
+    "año_inicio": 2021,
+    "año_fin": 2024,
+    "temporadas": 2,
+    "calificacion": 8.0,
+    "pais": "Corea del Sur"
+  },
+  {
+    "id": 301,
+    "nombre": "El Padrino",
+    "genero": "Drama / Crimen",
+    "año": 1972,
+    "duracion_min": 175,
+    "calificacion": 9.2,
+    "director": "Francis Ford Coppola",
+    "pais": "Estados Unidos"
+  },
+  {
+    "id": 302,
+    "nombre": "Inception",
+    "genero": "Acción / Ciencia ficción",
+    "año": 2010,
+    "duracion_min": 148,
+    "calificacion": 8.8,
+    "director": "Christopher Nolan",
+    "pais": "Estados Unidos"
+  }
+]

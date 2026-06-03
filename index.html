@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Review de Series y Peliculas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1 id="titulo">Series y peliculas del Momento</h1>
+    <p id="subtitulo">Pagina especializada para review de tus series y peliculas</p>
+    
+    <div class="controles">
+      <button id="btnCargar">Mostrar Contenido</button>
+      <span id="estado"></span>
+    </div>
+
+    <div id="contenedorPeliculasYySeries" class="grid-PeliculasYySeries"></div>
+
+    <div id="error" class="mensaje-error oculto"></div>
+
+    <!-- PANEL DE PRÁCTICAS DOM -->
+    <h2>Prácticas DOM (del PDF)</h2>
+    <div class="panel-practicas">
+      <button id="demo-getId">1. getElementById → Resaltar título</button>
+      <button id="demo-queryAll">2. querySelectorAll → Destacar promedios altos</button>
+      <button id="demo-classList">3. classList.toggle → Alternar destaque</button>
+      <button id="demo-atributos">4. setAttribute / toggleAttribute</button>
+     </div>
+
+    <div id="log" class="log">Aquí verás qué método del DOM se ejecutó...</div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
